@@ -4,7 +4,7 @@
 
 **Personal account collection**
 
-![Legendary Hero Skins](https://img.shields.io/badge/Legendary%20Hero%20Skins-166-F99E1A?style=for-the-badge&labelColor=1F1F1F)
+![Legendary Hero Skins](https://img.shields.io/badge/Legendary%20Hero%20Skins-252-F99E1A?style=for-the-badge&labelColor=1F1F1F)
 ![Mythic Hero Skins](https://img.shields.io/badge/Mythic%20Hero%20Skins-7-B53BFF?style=for-the-badge&labelColor=1F1F1F)
 ![Mythic Weapon Skins](https://img.shields.io/badge/Mythic%20Weapon%20Skins-3-00D4FF?style=for-the-badge&labelColor=1F1F1F)
 ![Competitive Variants](https://img.shields.io/badge/Competitive%20Weapon%20Variants-5-00A651?style=for-the-badge&labelColor=1F1F1F)
@@ -20,7 +20,7 @@
 
 | Category | Count |
 | :--- | :---: |
-| Legendary Hero Skins | **166** |
+| Legendary Hero Skins | **252** |
 | Mythic Hero Skins | **7** |
 | Mythic Weapon Skins | **3** |
 | Legendary Weapon Skins | **1** |
